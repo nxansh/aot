@@ -1,0 +1,250 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  overflow:hidden;
+  font-family:Arial, sans-serif;
+  background:black;
+}
+
+
+
+
+
+/* CANVAS */
+
+canvas{
+  position:fixed;
+  top:0;
+  left:0;
+}
+
+
+
+
+
+/* LOADING SCREEN */
+
+.loading-screen{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:black;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  z-index:999;
+  animation:fadeOut 2s ease forwards;
+  animation-delay:2s;
+}
+
+.loading-screen h1{
+  font-size:80px;
+  color:cyan;
+  text-shadow:0 0 30px cyan;
+  letter-spacing:8px;
+}
+
+.loading-screen p{
+  margin-top:20px;
+  color:#aaa;
+  font-size:18px;
+}
+
+@keyframes fadeOut{
+  to{
+    opacity:0;
+    visibility:hidden;
+  }
+}
+
+
+
+
+
+/* MAIN MENU */
+
+.main-menu{
+  position:fixed;
+  width:100%;
+  height:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  z-index:20;
+  background:linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.4),
+    rgba(0,0,0,0.8)
+  );
+}
+
+.logo-area{
+  position:absolute;
+  top:50px;
+  left:50px;
+}
+
+.logo-area h1{
+  font-size:90px;
+  color:cyan;
+  text-shadow:
+  0 0 20px cyan,
+  0 0 50px cyan;
+  letter-spacing:10px;
+}
+
+.logo-area p{
+  color:#ccc;
+  margin-top:10px;
+  font-size:20px;
+}
+
+
+
+
+
+/* BUTTONS */
+
+.menu-buttons{
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+.menu-buttons button{
+  width:340px;
+  padding:18px;
+  border:none;
+  border-radius:15px;
+  font-size:18px;
+  cursor:pointer;
+  color:white;
+
+  background:
+  rgba(0,255,255,0.1);
+
+  border:1px solid cyan;
+
+  backdrop-filter:blur(10px);
+
+  transition:0.3s;
+}
+
+.menu-buttons button:hover{
+  transform:scale(1.06);
+
+  background:cyan;
+
+  color:black;
+
+  box-shadow:
+  0 0 20px cyan,
+  0 0 50px cyan;
+}
+
+
+
+
+
+/* DEVELOPER */
+
+.developer{
+  position:absolute;
+  bottom:20px;
+  left:20px;
+  color:#888;
+  font-size:14px;
+}
+
+.about-me{
+  position:absolute;
+  bottom:20px;
+  right:20px;
+  color:#888;
+  text-align:right;
+  font-size:13px;
+}
+
+
+
+
+
+/* HUD */
+
+.hud{
+  position:fixed;
+  top:20px;
+  right:20px;
+  z-index:15;
+  color:white;
+}
+
+.top-bar{
+  margin-bottom:20px;
+}
+
+.player-info h2{
+  color:cyan;
+}
+
+.player-info p{
+  color:#aaa;
+}
+
+
+
+
+
+/* BARS */
+
+.bars{
+  width:280px;
+}
+
+.bar{
+  width:100%;
+  height:20px;
+  background:#222;
+  border-radius:30px;
+  overflow:hidden;
+  margin-bottom:15px;
+  border:1px solid rgba(255,255,255,0.2);
+}
+
+.health-fill{
+  width:100%;
+  height:100%;
+  background:linear-gradient(
+    to right,
+    #ff004c,
+    #ff5f7e
+  );
+}
+
+.stamina-fill{
+  width:100%;
+  height:100%;
+  background:linear-gradient(
+    to right,
+    cyan,
+    #00ff9d
+  );
+}
+
+
+
+
+
+/* CONTROLS */
+
+.controls{
+  margin-top:20px;
+  line-height:1.8;
+  color:#ccc;
+}

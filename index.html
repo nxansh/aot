@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>LAST WALL</title>
+
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+    }
+  }
+  </script>
+
+</head>
+
+<body>
+
+  <!-- LOADING SCREEN -->
+
+  <div class="loading-screen">
+
+    <h1>LAST WALL</h1>
+
+    <p>Entering The World...</p>
+
+  </div>
+
+
+
+
+
+  <!-- MAIN MENU -->
+
+  <div class="main-menu">
+
+    <div class="logo-area">
+
+      <h1>LAST WALL</h1>
+
+      <p>Humanity Will Rise Again</p>
+
+    </div>
+
+
+
+    <div class="menu-buttons">
+
+      <button id="startBtn">START GAME</button>
+
+      <button>CONTINUE</button>
+
+      <button>INVENTORY</button>
+
+      <button>SETTINGS</button>
+
+      <button>MULTIPLAYER (SOON)</button>
+
+    </div>
+
+
+
+    <div class="developer">
+      Developed By Ansh
+    </div>
+
+
+
+    <div class="about-me">
+      Student • Anime Fan • Future AI Developer
+    </div>
+
+  </div>
+
+
+
+
+
+  <!-- HUD -->
+
+  <div class="hud">
+
+    <div class="top-bar">
+
+      <div class="player-info">
+
+        <h2>Cadet Rank</h2>
+
+        <p>Level 1</p>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="bars">
+
+      <div class="bar">
+
+        <div class="health-fill"></div>
+
+      </div>
+
+      <div class="bar">
+
+        <div class="stamina-fill"></div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="controls">
+
+      <p>WASD = MOVE</p>
+
+      <p>SHIFT = SPRINT</p>
+
+      <p>SPACE = JUMP</p>
+
+    </div>
+
+  </div>
+
+
+
+
+
+  <!-- GAME CANVAS -->
+
+  <canvas id="bg"></canvas>
+
+
+
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
